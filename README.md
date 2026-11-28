@@ -15,6 +15,8 @@ Unlike traditional cloud services, your files **are never uploaded to or stored 
 
 ---
 
+![Room](./screenshots/01-room.png)
+
 ## How it works
 
 1. **Create a room:** Choose your desired access level and instantly generate a QR Code, direct link, or 6-digit code.
